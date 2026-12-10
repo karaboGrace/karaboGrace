@@ -1,7 +1,6 @@
 ### Hi, I'm Karabo
-
-I love building things and finding out why things work the way they do, a backend engineer with a BSc in Mathematics & Computer Science, focused on systems architecture, scalability, and API design.
 ---
+I love building things and finding out why things work the way they do, a backend engineer with a BSc in Mathematics & Computer Science, focused on systems architecture, scalability, and API design.
 
 ### 🧰 Tools & Tech
 
